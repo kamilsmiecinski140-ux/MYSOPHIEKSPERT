@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kosmetolog ostrzega: plamy starcze to nie wyrok</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:16px;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:#222;background:#fff;line-height:1.75;overflow-x:hidden}
+.w{width:100%;max-width:620px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
+img{display:block;max-width:100%;height:auto}
+
+.bar{background:#1a3c5e;color:#fff;text-align:center;padding:10px 16px;font-size:13px;font-weight:600}
+.bar b{color:#ffd666}
+
+header{border-bottom:1px solid #e5e0d8;padding:14px 0;background:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#1a3c5e}
+.hnav{font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:1.5px}
+
+main{padding-bottom:2rem}
+main p{margin-bottom:1.2em;font-size:1rem;color:#333}
+main strong{font-weight:600;color:#111}
+main h2{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#111;margin-top:2.5rem;margin-bottom:1rem;line-height:1.3}
+main h3{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;color:#222;margin-top:2rem;margin-bottom:0.7rem;line-height:1.35}
+
+.hero{padding-top:2rem;padding-bottom:1.5rem}
+.tag{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#1a3c5e;font-weight:700;border:1px solid #1a3c5e;padding:3px 10px;border-radius:3px;margin-bottom:14px}
+.hero h1{font-family:'Playfair Display',serif;font-size:1.65rem;line-height:1.3;font-weight:700;color:#111;margin-bottom:14px}
+.hero-sub{font-size:1.02rem;color:#555;line-height:1.65}
+
+.author{display:flex;align-items:center;gap:14px;padding:16px 0;border-top:1px solid #e5e0d8;border-bottom:1px solid #e5e0d8;margin-bottom:1.75rem}
+.author-photo{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #e5e0d8;flex-shrink:0}
+.a-name{font-weight:700;font-size:15px;color:#111}
+.a-role{font-size:13px;color:#888}
+.a-date{font-size:12px;color:#bbb}
+.badge{display:inline-block;background:#e3edf5;color:#1a3c5e;font-size:9px;font-weight:700;padding:2px 8px;border-radius:3px;margin-left:5px;text-transform:uppercase;letter-spacing:.5px;vertical-align:middle}
+
+.img-full{width:100%;border-radius:6px;margin-top:1.4rem;margin-bottom:1.4rem}
+.img-cap{font-size:12px;color:#aaa;text-align:center;margin-top:-8px;margin-bottom:1.4rem;font-style:italic}
+
+.box{padding:18px 20px;margin-top:1.6rem;margin-bottom:1.6rem;border-radius:0 6px 6px 0;font-size:0.93rem;line-height:1.7}
+.box-y{background:#FFF8ED;border-left:4px solid #E8A838}
+.box-b{background:#EDF3F9;border-left:4px solid #1a3c5e}
+.box strong{display:block;margin-bottom:6px;color:#111}
+
+.bq{border-left:3px solid #1a3c5e;background:#f9f7f4;padding:18px 20px;margin-top:1.6rem;margin-bottom:1.6rem;border-radius:0 6px 6px 0}
+.bq p{font-style:italic;font-size:1.02rem;color:#333;margin-bottom:6px}
+.bq cite{font-style:normal;font-weight:600;font-size:14px;color:#888}
+
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.6rem;margin-bottom:1.6rem}
+.ba figure{text-align:center}
+.ba img{width:100%;border-radius:6px;aspect-ratio:1/1;object-fit:cover}
+.ba figcaption{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:#888;padding:8px 0}
+
+.tbl{width:100%;border-collapse:collapse;margin-top:1.6rem;margin-bottom:1.6rem;font-size:14px}
+.tbl th{background:#1a3c5e;color:#fff;padding:10px 12px;text-align:left;font-weight:600;font-size:12px}
+.tbl td{padding:10px 12px;border-bottom:1px solid #e5e0d8;vertical-align:top}
+.tbl tr:nth-child(even){background:#f9f7f4}
+.tbl tr:last-child{background:#eaf5ee;font-weight:600}
+.ty{color:#27AE60;font-weight:700}
+.tn{color:#C0392B;font-weight:700}
+
+.rv{background:#f9f7f4;border:1px solid #e5e0d8;border-radius:8px;padding:18px;margin-top:1.1rem;margin-bottom:1.1rem}
+.rv-top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.rv-av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.rv-who{font-weight:600;font-size:14px;color:#222}
+.rv-loc{font-size:11px;color:#aaa}
+.rv-stars{color:#E8A838;font-size:14px;letter-spacing:1px;margin-bottom:5px}
+.rv-body{font-size:14.5px;line-height:1.7;color:#444}
+
+.prod{text-align:center;margin-top:1.6rem;margin-bottom:1.6rem}
+.prod img{max-width:220px;margin-left:auto;margin-right:auto;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,.07)}
+
+.sci{background:#EDF3F9;border-radius:8px;padding:20px;margin-top:1.6rem;margin-bottom:1.6rem}
+.sci h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;color:#1a3c5e;margin-bottom:10px}
+.sci-row{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.sci-icon{width:36px;height:36px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0}
+.sci-text{font-size:0.9rem;line-height:1.6;color:#444}
+.sci-text strong{color:#1a3c5e}
+
+.cta{background:#f9f7f4;border:2px solid #27AE60;border-radius:10px;padding:2rem 1.5rem;text-align:center;margin-top:2.5rem;margin-bottom:2.5rem}
+.cta h3{font-family:'Playfair Display',serif;font-size:1.25rem;margin-top:0;margin-bottom:4px;color:#111}
+.cta-old{text-decoration:line-through;color:#aaa;font-size:15px}
+.cta-price{font-size:2rem;font-weight:700;color:#27AE60;margin-top:6px;margin-bottom:14px}
+.cta-btn{display:inline-block;background:#27AE60;color:#fff;padding:14px 40px;border-radius:50px;font-size:16px;font-weight:700;text-decoration:none;transition:background 0.2s}
+.cta-btn:hover{background:#219150}
+.cta-info{font-size:13px;color:#999;margin-top:12px}
+.cta-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin-top:12px;font-size:12px;color:#666}
+.cta-tags span::before{content:"✓ ";color:#27AE60;font-weight:700}
+
+.sep{border:0;height:1px;background:#e5e0d8;margin-top:2.5rem;margin-bottom:2.5rem}
+
+footer{background:#f4f2ef;padding:2rem 1rem;text-align:center;font-size:12px;color:#bbb;margin-bottom:65px}
+footer p{margin-bottom:4px}
+
+.sticky{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,0.97);backdrop-filter:blur(10px);border-top:1px solid #e5e0d8;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;z-index:9999}
+.s-name{font-weight:700;font-size:14px;color:#111}
+.s-meta{font-size:12px;color:#999}
+.s-btn{background:#27AE60;color:#fff;padding:10px 20px;border-radius:50px;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+
+@media(max-width:480px){
+.hero h1{font-size:1.35rem}
+main h2{font-size:1.25rem}
+.cta-btn{padding:13px 30px;font-size:15px}
+.tbl{font-size:12px}
+.tbl td,.tbl th{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">PROMOCJA CZERWCOWA: <b>Darmowa dostawa</b> + 30-dniowa gwarancja zwrotu</div>
+
+<header><div class="w">
+<div class="logo">Katarzyna Maj — Kosmetolog</div>
+<div class="hnav">Pielęgnacja · Porady</div>
+</div></header>
+
+<main class="w">
+
+<div class="hero">
+<div class="tag">Pielęgnacja cery dojrzałej</div>
+<h1>Kosmetolog z 12-letnim doświadczeniem ujawnia: dlaczego plamy starcze się pogarszają — i jak nowa polska formuła pomaga je ukryć w kilka sekund</h1>
+<p class="hero-sub">Jeśli masz 40+ lat i widzisz ciemne plamy na twarzy, które nie chcą zniknąć mimo kremów, serum i wizyt u kosmetyczki — przeczytaj ten artykuł do końca.</p>
+</div>
+
+<div class="author">
+<img class="author-photo" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162526_df56da64-1133-4a55-a592-38aefe1b5398.png" alt="Katarzyna Maj">
+<div>
+<div class="a-name">Katarzyna Maj <span class="badge">Zweryfikowany ekspert</span></div>
+<div class="a-role">Kosmetolog kliniczny, 12 lat praktyki</div>
+<div class="a-date">Ostatnia aktualizacja: 18 maja 2026</div>
+</div>
+</div>
+
+<img class="img-full" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162534_94c05d3b-f893-43a4-a1f5-0c552d232fd6.png" alt="Bożena, 47 lat — przed pierwszym użyciem Sofie One">
+<p class="img-cap">Bożena, 47 lat — zdjęcie przed pierwszym użyciem Sofie One</p>
+
+<p>Pani Bożena, 47 lat, przyszła do mojego gabinetu w październiku ubiegłego roku.</p>
+
+<p>Usiadła na fotelu, spojrzała na mnie i powiedziała wprost:</p>
+
+<div class="bq">
+<p>„Pani Kasiu, ja już nie chcę wychodzić z domu bez makijażu. Te plamy na policzkach są coraz ciemniejsze. Próbowałam wszystkiego. Nic nie działa."</p>
+<cite>— Bożena, 47 lat, Wrocław</cite>
+</div>
+
+<p>Słyszałam to już setki razy. Od kobiet w wieku 40, 50, 60 lat. Kobiet, które przez lata używały kremów z witaminą C, serum z retinolem, peelingów chemicznych, laserów za kilka tysięcy złotych.</p>
+
+<p>I nadal, każdego ranka patrzyły w lustro i widziały to samo — <strong>ciemne, brązowe plamy, których żadnym podkładem nie dało się równomiernie zakryć.</strong></p>
+
+<img class="img-full" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_165939_1133c980-88ea-4253-b3d9-9b1a229e71a5.png" alt="Plamy starcze — zbliżenie">
+<p class="img-cap">Przebarwienia starcze na twarzy — tak wygląda nadmiar melaniny</p>
+
+<div class="box box-y">
+<strong>Co już próbowała Bożena:</strong>
+Krem z witaminą C — 4 miesiące stosowania. Zero widocznej różnicy.<br><br>
+Serum z retinolem — podrażnienia i zaczerwienienia, plamy wróciły po odstawieniu.<br><br>
+Peeling u kosmetyczki — 800 zł za serię. Plamy jaśniejsze na 2 tygodnie, potem wracały.<br><br>
+Podkład z drogerii — osiadał w zmarszczkach, nie krył plam, efekt maski po 3 godzinach.<br><br>
+Podkład premium za 200+ zł — lepszy, ale dalej widać plamy w dziennym świetle.
+</div>
+
+<p>Widziałam jej frustrację. Ale kiedy Bożena powiedziała mi coś jeszcze, zrozumiałam, że ten problem jest większy niż kosmetyka.</p>
+
+<p><strong>„Pani Kasiu, ja odmawiam koleżankom wyjścia na kawę. Bo w słońcu te plamy są jeszcze bardziej widoczne. Czuję się stara."</strong></p>
+
+<p>To nie jest historia o kremie. To historia o pewności siebie, która znika razem z równomiernym kolorytem skóry.</p>
+
+<hr class="sep">
+
+<h2>Co zobaczyłam na twarzy Bożeny 30 sekund później</h2>
+
+<p>Tego dnia w gabinecie miałam próbę nowego polskiego produktu od koleżanki dermatolog.</p>
+
+<p>Poprosiłam Bożenę, żeby go wypróbowała. Była sceptyczna — i miała prawo być. Po tylu porażkach trudno uwierzyć w kolejną obietnicę.</p>
+
+<p>Ale kiedy naniosła go na jedną stronę twarzy — obie zamarłyśmy.</p>
+
+<div class="ba">
+<figure>
+<img src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162534_94c05d3b-f893-43a4-a1f5-0c552d232fd6.png" alt="Przed">
+<figcaption>Przed</figcaption>
+</figure>
+<figure>
+<img src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162541_745847ad-82a9-47e9-8b09-6d7d228fd477.png" alt="Po użyciu Sofie One">
+<figcaption>Po Sofie One</figcaption>
+</figure>
+</div>
+
+<p>Plamy się wtopiły w równomierny, naturalny koloryt. Nie było maski. Nie było grubo nałożonej warstwy. Była czysta, jednolita, rozświetlona cera — jakby Bożena cofnęła zegar o 10 lat.</p>
+
+<div class="bq">
+<p>„To jakby ktoś wymazał te plamy gumką."</p>
+<cite>— Bożena, po pierwszym użyciu Sofie One</cite>
+</div>
+
+<hr class="sep">
+
+<h2>Dlaczego dotychczasowe metody nie działały — i dlaczego to nie Twoja wina</h2>
+
+<p>Przez 12 lat praktyki odkryłam, że <strong>95% kobiet po 40. roku życia walczy z plamami na źle wybranym froncie.</strong></p>
+
+<h3>Problem nr 1: Kremy rozjaśniające leczą powierzchnię, nie przyczynę</h3>
+
+<p>Plamy starcze powstają głęboko w epidermis — w warstwie podstawowej, gdzie melanocyty produkują nadmiar melaniny. Krem z witaminą C działa na górnych warstwach naskórka. To jakby malować ścianę na biało, kiedy pleśń jest w środku.</p>
+
+<p>Badania opublikowane w <strong>Journal of Dermatological Science (2022)</strong> potwierdzają: miejscowe środki rozjaśniające redukują przebarwienia o zaledwie 12-18% po 12 tygodniach u kobiet powyżej 40 roku życia.</p>
+
+<h3>Problem nr 2: Podkłady nie są zaprojektowane do maskowania plam</h3>
+
+<p>Plamy starcze są <strong>3-5 razy ciemniejsze</strong> niż otaczająca je skóra. Zwykły podkład nie ma wystarczającej pigmentacji, by je pokryć bez grubej warstwy. Co gorsza — tradycyjne podkłady po kilku godzinach oksydują, ściągają się w zmarszczkach i podkreślają to, co chciałabyś ukryć.</p>
+
+<img class="img-full" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162557_cf8fe6f6-4101-4003-b4a8-21eba9d3990b.png" alt="Jak niacynamid działa w skórze">
+<p class="img-cap">Niacynamid hamuje transfer melaniny do górnych warstw naskórka</p>
+
+<div class="box box-b">
+<strong>Czego Twój lekarz Ci nie powie:</strong>
+Problem plam starczych ma dwie warstwy. Pierwsza to nadprodukcja melaniny (przyczyna biologiczna). Druga to nierównomierny koloryt widoczny na powierzchni (przyczyna wizualna). Kremy walczą z pierwszą warstwą — wolno. Podkłady walczą z drugą — ale źle. Potrzebujesz produktu, który robi <strong>obie rzeczy naraz</strong>.
+</div>
+
+<hr class="sep">
+
+<h2>Przetestowałam wszystkie rozwiązania na rynku</h2>
+
+<p>Jako kosmetolog kliniczny przetestowałam ponad 40 produktów. Oto moja uczciwa ocena:</p>
+
+<table class="tbl">
+<thead><tr><th>Metoda</th><th>Działa?</th><th>Główny problem</th></tr></thead>
+<tbody>
+<tr><td>Kremy z wit. C</td><td class="tn">Słabo</td><td>12-18% po 3 miesiącach</td></tr>
+<tr><td>Retinol</td><td class="tn">Częściowo</td><td>Podrażnia, plamy wracają</td></tr>
+<tr><td>Laser / peeling</td><td class="tn">Tymczasowo</td><td>600-3000 zł, efekt znika</td></tr>
+<tr><td>Podkład drogeryjny</td><td class="tn">Nie</td><td>Efekt maski, oksyduje</td></tr>
+<tr><td>Podkład premium</td><td class="tn">Częściowo</td><td>Zmarszczki, 200+ zł</td></tr>
+<tr><td>Sofie One</td><td class="ty">Tak</td><td>Kryje + pielęgnuje, 129 zł</td></tr>
+</tbody>
+</table>
+
+<hr class="sep">
+
+<h2>Odkrycie, które zmieniło moje podejście do przebarwień</h2>
+
+<p>W grudniu 2025 roku koleżanka dermatolog podesłała mi kosmetyk od polskiej marki Sofie:</p>
+
+<div class="bq">
+<p>„Katarzyno, to nie jest kolejny podkład. To pierwszy kosmetyk, który robi to, czego szukamy od lat."</p>
+<cite>— Dr Natalia Zawodnik, dermatolog</cite>
+</div>
+
+<p>Byłam sceptyczna. Ale kiedy przetestowałam na pacjentkach — zrozumiałam, dlaczego to coś innego.</p>
+
+<div class="prod">
+<img src="https://mysofie.pl/cdn/shop/files/dss_530x.png?v=1778842616" alt="Sofie One — podkład w sztyfcie">
+</div>
+
+<h3>Sofie One — jak to naprawdę działa</h3>
+
+<p>Sofie One to <strong>podkład w sztyfcie z wbudowanym pędzlem</strong>, stworzony specjalnie dla cery dojrzałej. To co go wyróżnia, to formuła z 4 aktywnymi składnikami:</p>
+
+<div class="sci">
+<h4>4 składniki, które działają razem</h4>
+<div class="sci-row">
+<div class="sci-icon" style="background:#2d6a9f">N</div>
+<div class="sci-text"><strong>Niacynamid (witamina B3)</strong> — hamuje transfer melaniny do górnych warstw skóry. Badania w British Journal of Dermatology: redukcja przebarwień o 35-68% w 8-12 tygodni. Działa od razu jako pigment wyrównujący.</div>
+</div>
+<div class="sci-row">
+<div class="sci-icon" style="background:#8B6F5E">K</div>
+<div class="sci-text"><strong>Hydrolizowany kolagen</strong> — tworzy mikrofilm wygładzający skórę. Utrzymuje krycie na miejscu bez osiadania w bruzdach i zmarszczkach.</div>
+</div>
+<div class="sci-row">
+<div class="sci-icon" style="background:#7a9d6c">O</div>
+<div class="sci-text"><strong>Kompleks olejów naturalnych</strong> — odżywia i chroni barierę skórną. Podkład nie wysusza i nie podkreśla drobnych linii.</div>
+</div>
+<div class="sci-row">
+<div class="sci-icon" style="background:#5a8fa8">H</div>
+<div class="sci-text"><strong>Kwas hialuronowy + gliceryna</strong> — wiążą wilgoć w skórze. Efekt świeżości i nawilżenia widoczny cały dzień.</div>
+</div>
+</div>
+
+<div class="prod">
+<img src="https://mysofie.pl/cdn/shop/files/jnj_530x.png?v=1778837990" alt="Sofie One z wbudowanym pędzlem">
+</div>
+
+<div class="box box-y">
+<strong>Kluczowa różnica:</strong>
+Tradycyjne podkłady leżą NA skórze. Sofie One wtapia się W skórę. Lekka, oddychająca formuła nie blokuje porów, nie osiada w zmarszczkach i nie oksyduje. Jednocześnie niacynamid pracuje pod spodem, stopniowo rozjaśniając plamy z każdym użyciem. Dlatego pacjentki mówią, że po 3-4 tygodniach plamy są jaśniejsze nawet BEZ podkładu.
+</div>
+
+<hr class="sep">
+
+<h2>Co mówią moje pacjentki</h2>
+
+<p>Od stycznia 2026 poleciłam Sofie One ponad 80 pacjentkom. Oto kilka ich historii:</p>
+
+<div class="rv">
+<div class="rv-top">
+<img class="rv-av" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162604_4e726d2d-944f-4728-8ed4-ba29ecdcc594.png" alt="Grażyna R.">
+<div><div class="rv-who">Grażyna R., 54 lata, Kraków</div><div class="rv-loc">Zweryfikowana klientka</div></div>
+</div>
+<div class="rv-stars">★★★★★</div>
+<p class="rv-body">„Mam 54 lata i od 6 lat walczę z plamami na policzkach. Wydałam kilka tysięcy na lasery i kremy. Sofie One nakładam rano w 2 minuty i cały dzień wyglądam jak po zabiegu w gabinecie. Mąż powiedział, że odmłodniałam."</p>
+</div>
+
+<div class="rv">
+<div class="rv-top">
+<img class="rv-av" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162647_35e64137-1870-4aa3-b712-5d711656ec60.png" alt="Dorota W.">
+<div><div class="rv-who">Dorota W., 43 lata, Warszawa</div><div class="rv-loc">Zweryfikowana klientka</div></div>
+</div>
+<div class="rv-stars">★★★★★</div>
+<p class="rv-body">„Nigdy nie pisałam opinii o kosmetykach, ale ten zasługuje. Mam przebarwienia po ciąży. Sofie One kryje idealnie, ale nie czuć go na skórze. Po 3 tygodniach plamy są jaśniejsze nawet BEZ podkładu."</p>
+</div>
+
+<div class="rv">
+<div class="rv-top">
+<img class="rv-av" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162611_be5be95b-3914-4e80-a20b-5a0f5ee377d8.png" alt="Teresa K.">
+<div><div class="rv-who">Teresa K., 61 lat, Poznań</div><div class="rv-loc">Zweryfikowana klientka</div></div>
+</div>
+<div class="rv-stars">★★★★★</div>
+<p class="rv-body">„Mam 61 lat i przestałam używać podkładów, bo podkreślały zmarszczki. Córka zamówiła mi Sofie One. Pierwszego dnia nie mogłam uwierzyć — skóra wygląda gładko i naturalnie. Kryje plamy, ale nie czuć warstwy. Noszę go codziennie już 2 miesiące."</p>
+</div>
+
+<div class="rv">
+<div class="rv-top">
+<img class="rv-av" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162604_4e726d2d-944f-4728-8ed4-ba29ecdcc594.png" alt="Małgorzata K.">
+<div><div class="rv-who">Małgorzata K., 49 lat, Gdańsk</div><div class="rv-loc">Zweryfikowana klientka</div></div>
+</div>
+<div class="rv-stars">★★★★★</div>
+<p class="rv-body">„Pędzelek wbudowany w produkt to genialne rozwiązanie. Noszę w torebce i nakładam w 2 minuty. Odcień Naturelle idealnie dopasował się do mojej cery. Koleżanki pytają, co się zmieniło — a ja mówię, że nic."</p>
+</div>
+
+<p><strong>Łącznie Sofie One ma ponad 1000 opinii ze średnią 4.8/5</strong> od kobiet w wieku 35-70 lat z całej Polski.</p>
+
+<img class="img-full" src="https://d8j0ntlcm91z4.cloudfront.net/user_353Z03JBqVJoWNvfXCYSKcFNlQB/hf_20260518_162548_25ae3af5-f0ae-4a0b-9ef3-74c6b09dd2a3.png" alt="Kobieta 40+ wygląda promiennie">
+
+<hr class="sep">
+
+<h2>Twoje wątpliwości — moje odpowiedzi</h2>
+
+<p><strong>„Czy to naprawdę zakryje moje plamy?"</strong></p>
+<p>Tak. Sofie One ma buildowalne krycie — jedna warstwa wyrównuje koloryt, druga zakrywa nawet ciemne plamy starcze. Formuła nie tworzy maski — wtapia się w skórę.</p>
+
+<p><strong>„Mam 55 lat, zmarszczki, suchą cerę. Nie osiadzie w bruzdach?"</strong></p>
+<p>Nie. Hydrolizowany kolagen i kwas hialuronowy utrzymują nawilżenie i elastyczność. Formuła stworzona specjalnie dla cery dojrzałej.</p>
+
+<p><strong>„129 zł to dużo za podkład."</strong></p>
+
+<div class="box box-y">
+Laser na przebarwienia: <strong>600-3000 zł</strong> za serię (efekt tymczasowy)<br><br>
+Krem rozjaśniający premium: <strong>150-300 zł</strong> (wynik po 3 miesiącach, jeśli w ogóle)<br><br>
+Podkład Estée Lauder: <strong>219 zł</strong> (bez składników pielęgnacyjnych)<br><br>
+<strong>Sofie One: 129 zł</strong> — natychmiastowe krycie + aktywna pielęgnacja + darmowa dostawa + 30 dni na zwrot
+</div>
+
+<p><strong>„A co jeśli nie pasuje odcień?"</strong></p>
+<p>Sofie One jest dostępny w 3 odcieniach: Naturelle, Dorée i Ambrée. Jeśli mimo to nie będzie idealny — masz <strong>30 dni na zwrot pieniędzy, bez pytań</strong>.</p>
+
+<hr class="sep">
+
+<h2>Wróć do Bożeny</h2>
+
+<p>Pamiętasz Bożenę? Kobieta, która odmawiała koleżankom wyjścia na kawę, bo w słońcu plamy były zbyt widoczne?</p>
+
+<p>Dwa miesiące później napisała do mnie:</p>
+
+<div class="bq">
+<p>„Pani Kasiu, wczoraj byłam na przyjęciu urodzinowym koleżanki. Na zewnątrz, w słońcu. I po raz pierwszy od lat nie myślałam o swoich plamach. Po prostu się bawiłam. Dziękuję."</p>
+<cite>— Bożena, 47 lat, Wrocław</cite>
+</div>
+
+<p>Jeśli rozpoznajesz się w historii Bożeny — jeśli codziennie patrzysz w lustro i widzisz plamy, które żadnym kremem nie chcą zniknąć — to może być Twój moment.</p>
+
+<div class="cta">
+<h3>Sofie One — Podkład + Pielęgnacja w Jednym</h3>
+<div class="prod" style="margin:12px 0">
+<img src="https://mysofie.pl/cdn/shop/files/SDEWQDEDS_530x.png?v=1778837889" alt="Sofie One" style="max-width:180px">
+</div>
+<div><span class="cta-old">179 zł</span></div>
+<div class="cta-price">129 zł</div>
+<a href="https://mysofie.pl/products/sofie-one" class="cta-btn">Zamów Sofie One →</a>
+<div class="cta-info">Darmowa dostawa · Wysyłka w 24h · 30 dni na zwrot</div>
+<div class="cta-tags">
+<span>Polska marka</span>
+<span>Niacynamid + Kolagen</span>
+<span>1000+ opinii 4.8/5</span>
+<span>Gwarancja zwrotu</span>
+</div>
+</div>
+
+<p style="text-align:center;font-size:12px;color:#bbb">Ocena 4.8/5 na podstawie ponad 1000 zweryfikowanych opinii. Wyniki indywidualne. Produkt kosmetyczny, nie leczniczy.</p>
+
+</main>
+
+<footer>
+<p>Artykuł opublikowany przez Katarzynę Maj — Kosmetolog Kliniczny</p>
+<p>Informacje mają charakter edukacyjny i nie stanowią porady medycznej.</p>
+<p>© 2026 Katarzyna Maj — Kosmetolog</p>
+</footer>
+
+<div class="sticky">
+<div>
+<div class="s-name">Sofie One — 129 zł</div>
+<div class="s-meta">Darmowa dostawa · Zwrot 30 dni</div>
+</div>
+<a href="https://mysofie.pl/products/sofie-one" class="s-btn">Zamów →</a>
+</div>
+
+</body>
+</html>
